@@ -1,0 +1,14 @@
+
+{
+  "name": "bootstrap-sass-customization",
+  "version": "1.0.0",
+  "scripts": {
+    "sass": "sass scss:css"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  },
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}
